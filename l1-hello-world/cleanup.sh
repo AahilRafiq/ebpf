@@ -1,0 +1,1 @@
+sudo rm /sys/fs/bpf/mytracer
